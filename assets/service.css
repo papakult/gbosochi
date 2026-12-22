@@ -10,20 +10,12 @@ html {scroll-padding-top:90px}
   background:linear-gradient(110deg,#175bcd,#1265db);
   color:white; gap:8px; flex-wrap:wrap; text-align:center; padding:16px 24px
 }
-.call-now span,.call span,.repair span {white-space:nowrap}
+.call-now span,.call span {white-space:nowrap}
 .sticky-bar {padding-bottom:calc(8px + env(safe-area-inset-bottom))}
 .sticky-bar-spacer {height:calc(76px + env(safe-area-inset-bottom))}
 .sticky-bar a.call {max-width:520px;margin:auto}
 .sticky-bar {justify-content:center}
-.repair {
-  background:#101e30; color:white; border-radius:20px; overflow:hidden;
-  display:grid; grid-template-columns:1.25fr 1fr; margin-bottom:16px
-}
-.repair div {padding:clamp(24px,4vw,48px)}
-.repair h3 {font:700 clamp(25px,3vw,36px)/1.15 Rubik,sans-serif}
-.repair p,.map-embed p {font-size:17px; line-height:1.55; margin:16px 0 22px; color:#d7e2ef}
-.repair a {font:600 17px/1.6 Rubik,sans-serif; color:#91e1ff;text-underline-offset:4px;text-decoration:underline}
-.repair img {width:100%;height:100%;object-fit:cover;mask-image:linear-gradient(90deg,transparent,black 32%)}
+.map-embed p {font-size:17px; line-height:1.55; margin:16px 0 22px; color:#d7e2ef}
 .contacts-grid .map-embed {
   min-height:260px; display:grid; place-items:center; text-align:center; padding:25px 16px;
   background:linear-gradient(#07162acf,#07162adc),url(/assets/video/car-1-sedan-poster.jpg) center/cover
@@ -36,9 +28,6 @@ html {scroll-padding-top:90px}
   .hero .stat {padding:16px}
   .hero-ctas {margin-bottom:28px;gap:10px}
   .hero .hero-inner {padding-bottom:0}
-  .repair {grid-template-columns:1fr}
-  .repair img {height:180px;mask-image:linear-gradient(180deg,transparent,black 26%)}
-  .repair div {padding-bottom:8px}
   .contacts-panel {padding:24px 18px}
   .call-now.btn,.sticky-bar a.call {padding:15px 10px;font-size:15px}
   .btn.call-now {width:100%}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Установка ГБО и ремонт автомобилей в Сочи | Gaz service</title>
+<title>Ремонт автомобилей и установка ГБО в Сочи | Gaz service</title>
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -561,10 +561,10 @@
   }
 </style>
   <link rel="canonical" href="https://gbosochi.ru/">
-  <meta name="description" content="Установка ГБО в Сочи от 85 000 ₽. Ремонт автомобилей и обслуживание ГБО. Газ на авто за 1 день, климат, автоэлектрика, диагностика. Скидка 5% по промокоду САЙТ.">
+  <meta name="description" content="Ремонт двигателя, ходовой и подвески в Сочи. Диагностика, автоэлектрика и климат. Установка ГБО от 85 000 ₽, обслуживание и регистрация. Запись по телефону.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Установка ГБО и ремонт автомобилей в Сочи | Gaz service">
-  <meta property="og:description" content="Установка ГБО в Сочи от 85 000 ₽. Ремонт автомобилей и обслуживание ГБО. Скидка 5% по промокоду САЙТ.">
+  <meta property="og:title" content="Ремонт автомобилей и установка ГБО в Сочи | Gaz service">
+  <meta property="og:description" content="Ремонт двигателя, ходовой и подвески в Сочи. Диагностика, автоэлектрика и климат. Установка ГБО от 85 000 ₽, обслуживание и регистрация. Запись по телефону.">
   <meta property="og:url" content="https://gbosochi.ru/">
   <meta property="og:site_name" content="Gaz service">
   <meta property="og:image" content="https://gbosochi.ru/assets/video/hero-poster.jpg">
@@ -574,7 +574,7 @@
     "@context":"https://schema.org",
     "@type":"AutoRepair",
     "name":"Gaz service",
-    "description":"Ремонт автомобилей, установка и обслуживание ГБО, климатические системы, автоэлектрика в Сочи",
+    "description":"Ремонт двигателя и ходовой, диагностика подвески, установка и обслуживание ГБО в Сочи",
     "url":"https://gbosochi.ru/",
     "telephone":"+7-927-502-14-15",
     "address":{"@type":"PostalAddress","streetAddress":"ул. Фурманова 2/2","addressLocality":"Сочи","addressRegion":"Краснодарский край","postalCode":"354024","addressCountry":"RU"},
@@ -599,6 +599,8 @@
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Обслуживание кондиционеров"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Диагностика двигателя"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Ремонт автомобилей"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Ремонт двигателя"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Ремонт ходовой и подвески"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Автоэлектрика"}}
     ]},
     "sameAs":["https://2gis.ru/sochi/firm/70000001076498451","https://yandex.ru/maps/org/gaz_service/71149657998/"]
@@ -609,15 +611,17 @@
   <link rel="stylesheet" href="/assets/privacy.css">
   <script src="/assets/track.js?v=20261222" defer></script>
 <link rel="stylesheet" href="assets/007a-credit.css">
-<link rel="stylesheet" href="/assets/service.css">
+<link rel="stylesheet" href="/assets/service.css?v=2">
 <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+<link rel="stylesheet" href="/assets/workshop.css">
+<script src="/assets/workshop.js" defer></script>
 </head>
 <body>
 
 <!-- ===== PROMO BAR ===== -->
 <div class="promo-bar">
   <div class="promo-inner">
-    <span class="txt">Скидка <b>5%</b> на все работы — назовите промокод</span>
+    <span class="txt">Скидка <b>5%</b> на работы по промокоду</span>
     <span class="promo-code" id="promoCode" title="Нажмите, чтобы скопировать">
       <span class="code">САЙТ</span>
       <span class="copy">копировать</span>
@@ -641,7 +645,7 @@
           <path d="M72 44 C72 44 66 52 66 57 C66 60.8 68.7 63.5 72 63.5 C75.3 63.5 78 60.8 78 57 C78 52 72 44 72 44 Z" fill="#7fdcff"/>
         </svg>
       </span>
-      <span class="logo-text">Gaz service<span>ГБО · КЛИМАТ · СОЧИ</span></span>
+      <span class="logo-text">Gaz service<span>РЕМОНТ · ГБО · СОЧИ</span></span>
     </a>
     <div class="header-actions">
       <a href="tel:+79275021415" class="icon-btn" aria-label="Позвонить">
@@ -656,21 +660,22 @@
   <div class="nav-panel">
     <div class="nav-card">
       <a href="#top" class="nav-link active">Главная</a>
-      <div class="nav-link" id="servicesToggle">Услуги
+      <button type="button" class="nav-link" id="servicesToggle" aria-expanded="false" aria-controls="servicesSub">Услуги
         <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      </div>
+      </button>
       <div class="nav-sub" id="servicesSub">
-        <a href="#prices">Установка ГБО</a>
         <a href="#repair">Ремонт автомобилей</a>
-        <a href="#steps">Обслуживание и ремонт ГБО</a>
-        <a href="#form">Регистрация ГБО</a>
-        <a href="#services">Обслуживание климатических систем</a>
-        <a href="#services">Диагностика и ТО</a>
-        <a href="#services">Автоэлектрика и выезд</a>
+        <a href="#engine">Ремонт двигателя</a>
+        <a href="#suspension">Ходовая и подвеска</a>
+        <a href="#electric">Электрика и кондиционеры</a>
+        <a href="#symptoms">Что беспокоит в машине?</a>
+        <a href="#gas">Установка и ремонт ГБО</a>
+        <a href="#prices">Цены на ГБО</a>
+        <a href="#registration">Регистрация ГБО</a>
       </div>
       <a href="#about" class="nav-link">О компании</a>
       <a href="#promos" class="nav-link">Акции</a>
-      <div class="nav-link" id="usefulOpenBtn">Полезное</div>
+      <div class="nav-link" id="usefulOpenBtn">Статьи о ГБО</div>
       <a href="#reviews" class="nav-link">Отзывы</a>
       <a href="/abhazia/" class="nav-link">Клиентам из Абхазии</a>
       <a href="#contacts" class="nav-link">Контакты</a>
@@ -944,91 +949,102 @@
   <div class="hero-master"><img src="assets/img/master.jpg" alt="Мастер Gaz service"></div>
   <div class="container hero-inner">
     <span class="eyebrow" data-reveal>Сертифицированный автосервис в Сочи</span>
-    <h1 class="d1" data-reveal>Установка ГБО и <span class="grad">ремонт автомобилей</span> в&nbsp;Сочи</h1>
-    <p class="lead d2" data-reveal>Ставим и обслуживаем газовое оборудование. Проверяем двигатель, ремонтируем автоэлектрику и кондиционеры.</p>
-    <div class="hero-ctas d3" data-reveal>
-      <a href="tel:+79275021415" class="btn call-now">Позвонить <span>+7 927 502-14-15</span></a>
-      <a href="#prices" class="btn btn-blue">Цены на ГБО</a>
-    </div>
-    <div class="hero-stats d4" data-reveal>
-      <div class="stat"><div class="num" data-count="5">5<span class="suffix">,0</span></div><div class="lbl">рейтинг на 2ГИС и Яндексе</div></div>
-      <div class="stat"><div class="num" data-count="500">500<span class="suffix">+</span></div><div class="lbl">установок ГБО</div></div>
-      <div class="stat"><div class="num" data-count="1">1<span class="suffix"> день</span></div><div class="lbl">на установку под ключ</div></div>
-      <div class="stat"><div class="num" data-count="50">50<span class="suffix">%</span></div><div class="lbl">экономия на топливе</div></div>
-    </div>
+    <h1>Ремонт автомобилей <br>и <span class="grad">установка ГБО</span> в&nbsp;Сочи</h1>
+    <p class="lead">Ремонтируем двигатели, ходовую и подвеску. Ставим и обслуживаем газовое оборудование, помогаем с регистрацией ГБО.</p>
+    <nav class="directions" aria-label="Направления автосервиса">
+      <a href="#repair">Ремонт авто</a>
+      <a href="#gas">ГБО и цены</a>
+    </nav>
+    <div class="workshop-phone"><a href="tel:+79275021415" class="btn call-now">Позвонить <span>+7 927 502-14-15</span></a><span>Александр<br>С 9:00 по записи</span></div>
   </div>
 </section>
 
-<!-- ===== SERVICES ===== -->
 <section id="services">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow" data-reveal>Услуги</span>
-      <h2 class="d1" data-reveal>Что мы делаем</h2>
-
+  <div class="container" id="repair">
+    <div class="workshop-head">
+      <h2>Ремонт автомобилей</h2>
+      <a href="#symptoms">Выбрать по симптомам</a>
     </div>
-    <article class="repair" id="repair">
-      <div>
-        <h3>Ремонт автомобилей</h3>
-        <p>Машина плохо заводится, плавают обороты или перестал работать кондиционер? Расскажите мастеру, что случилось и когда заметили проблему.</p>
-        <a href="tel:+79275021415">Позвонить мастеру <span>+7 927 502-14-15</span></a>
+    <div class="job-grid">
+      <article class="job" id="engine">
+        <video autoplay muted loop playsinline preload="none" aria-hidden="true" poster="/assets/video/install-process-poster.jpg"><source src="/assets/video/install-process.mp4" type="video/mp4"></video>
+        <div><h3>Ремонт двигателя</h3><p>Если мотор троит, плохо заводится или теряет тягу, проверим работу двигателя и обсудим ремонт.</p></div>
+      </article>
+      <article class="job" id="suspension">
+        <video autoplay muted loop playsinline preload="none" aria-hidden="true" poster="/assets/video/hero-poster.jpg"><source src="/assets/video/hero.mp4" type="video/mp4"></video>
+        <div><h3>Ходовая и подвеска</h3><p>Ищем причину стука на неровностях. Проверяем амортизаторы, шаровые опоры и сайлентблоки.</p></div>
+      </article>
+      <article class="job" id="electric">
+        <video autoplay muted loop playsinline preload="none" aria-hidden="true" poster="/assets/video/service-electric-poster.jpg"><source src="/assets/video/service-electric.mp4" type="video/mp4"></video>
+        <div><h3>Автоэлектрика и климат</h3><p>Проверяем стартер, генератор и проводку. Ремонтируем и заправляем кондиционеры.</p></div>
+      </article>
+    </div>
+    <div id="symptoms">
+      <h3>Что беспокоит в машине?</h3>
+      <p>Выберите узел на фото или симптом в списке. Подскажем, что рассказать мастеру по телефону.</p>
+      <div class="fault-picker">
+        <div class="vehicle">
+          <img loading="lazy" src="/assets/img/car-de-bmw-sedan.jpg" alt="Расположение узлов автомобиля" width="960" height="540">
+          <button type="button" aria-controls="hint1" aria-label="Двигатель" hidden>1</button>
+          <button type="button" aria-controls="hint2" aria-label="Ходовая и подвеска" hidden>2</button>
+          <button type="button" aria-controls="hint3" aria-label="Автоэлектрика" hidden>3</button>
+          <button type="button" aria-controls="hint4" aria-label="Кондиционер" hidden>4</button>
+        </div>
+        <div class="fault-hints">
+          <details name="issue" id="hint1" open>
+            <summary><span>1</span>Двигатель работает неровно</summary>
+            <p>Скажите, на холодном или прогретом моторе плавают обороты. Если стоит ГБО, уточните, на каком топливе заметили проблему.</p>
+          </details>
+          <details name="issue" id="hint2">
+            <summary><span>2</span>Стук на неровностях</summary>
+            <p>Где слышен стук, спереди или сзади? Вспомните, появляется он на мелких кочках или при проезде лежачего полицейского.</p>
+          </details>
+          <details name="issue" id="hint3">
+            <summary><span>3</span>Проблемы с запуском</summary>
+            <p>Опишите, что происходит при запуске. Стартер крутит медленно, слышны щелчки или машина совсем не реагирует?</p>
+          </details>
+          <details name="issue" id="hint4">
+            <summary><span>4</span>Кондиционер плохо охлаждает</summary>
+            <p>Сравните силу потока и температуру воздуха в пробке и на ходу. Если кондиционер недавно заправляли, скажите когда.</p>
+          </details>
+        </div>
       </div>
-      <img src="/assets/video/install-process-poster.jpg" loading="lazy" alt="Мастер работает под капотом автомобиля">
-    </article>
-    <div class="services-grid">
-      <div class="glass service-card has-video" data-reveal>
-        <video autoplay muted loop playsinline poster="assets/video/service-gbo-install-poster.jpg"><source src="assets/video/service-gbo-install.mp4" type="video/mp4"></video>
-        <span class="svc-num">01</span>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M14 7h4a2 2 0 0 1 2 2v9M6 21V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v16M3 21h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <h3>Установка ГБО</h3>
-        <p>Монтаж газобаллонного оборудования на пропане.</p>
-      </div>
-      <div class="glass service-card has-video" data-reveal>
-        <video autoplay muted loop playsinline poster="assets/video/service-gbo-repair-poster.jpg"><source src="assets/video/service-gbo-repair.mp4" type="video/mp4"></video>
-        <span class="svc-num">02</span>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4L15 12l-3-3 2.7-2.7z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
-        <h3>Обслуживание<br>и ремонт ГБО</h3>
-        <p>Диагностика, регулировка, замена компонентов.</p>
-      </div>
-      <div class="glass service-card has-video" data-reveal>
-        <video autoplay muted loop playsinline poster="assets/video/service-registration-poster.jpg"><source src="assets/video/service-registration.mp4" type="video/mp4"></video>
-        <span class="svc-num">03</span>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-5M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
-        <h3>Регистрация ГБО</h3>
-        <p>Оформление документов и постановка на учёт в ГИБДД.</p>
-      </div>
-      <div class="glass service-card has-video" data-reveal>
-        <video autoplay muted loop playsinline poster="assets/video/service-climate-poster.jpg"><source src="assets/video/service-climate.mp4" type="video/mp4"></video>
-        <span class="svc-num">04</span>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.8"/></svg></div>
-        <h3>Климат<br>и кондиционеры</h3>
-        <p>Заправка и обслуживание автомобильных кондиционеров.</p>
-      </div>
-      <div class="glass service-card has-video" data-reveal>
-        <video autoplay muted loop playsinline poster="assets/video/service-diagnostic-poster.jpg"><source src="assets/video/service-diagnostic.mp4" type="video/mp4"></video>
-        <span class="svc-num">05</span>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 21h8M12 17v4M7 10l2.5 2.5L15 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h3>Диагностика и ТО</h3>
-        <p>Компьютерная диагностика двигателя и техобслуживание.</p>
-      </div>
-      <div class="glass service-card has-video" data-reveal>
-        <video autoplay muted loop playsinline poster="assets/video/service-electric-poster.jpg"><source src="assets/video/service-electric.mp4" type="video/mp4"></video>
-        <span class="svc-num">06</span>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4.5 13H11l-1 9 8.5-11H12l1-9z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
-        <h3>Автоэлектрика<br>и выезд</h3>
-        <p>Вся электрика авто: диагностика, проводка, стартеры, генераторы. Быстрый ремонт, есть выезд.</p>
-      </div>
+    </div>
+    <div class="estimate">
+      <div><h3>Сколько стоит ремонт</h3><p>Назовите Александру марку, модель и год выпуска автомобиля. Цена зависит от причины неисправности, объема работ и стоимости запчастей.</p></div>
+      <a href="tel:+79275021415" class="btn call-now">Позвонить <span>+7 927 502-14-15</span></a>
     </div>
   </div>
 </section>
-
+<section id="gas">
+  <div class="container">
+    <div class="workshop-head">
+      <h2>Установка и обслуживание ГБО</h2>
+      <a href="#prices">Цены на установку</a>
+    </div>
+    <div class="job-grid">
+      <article class="job" id="install">
+        <video autoplay muted loop playsinline preload="none" aria-hidden="true" poster="/assets/video/service-gbo-install-poster.jpg"><source src="/assets/video/service-gbo-install.mp4" type="video/mp4"></video>
+        <div><h3>Установка ГБО</h3><p>Подбираем комплект на пропане под модель автомобиля и объем двигателя. Подключаем и настраиваем оборудование.</p></div>
+      </article>
+      <article class="job" id="maintenance">
+        <video autoplay muted loop playsinline preload="none" aria-hidden="true" poster="/assets/video/service-gbo-repair-poster.jpg"><source src="/assets/video/service-gbo-repair.mp4" type="video/mp4"></video>
+        <div><h3>Обслуживание и ремонт</h3><p>Проверяем работу газовой системы, регулируем подачу газа и меняем неисправные компоненты.</p></div>
+      </article>
+      <article class="job" id="registration">
+        <video autoplay muted loop playsinline preload="none" aria-hidden="true" poster="/assets/video/service-registration-poster.jpg"><source src="/assets/video/service-registration.mp4" type="video/mp4"></video>
+        <div><h3>Регистрация ГБО</h3><p>Готовим документы для оформления газового оборудования и помогаем с регистрацией в ГИБДД.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
 <!-- ===== PRICES ===== -->
 <section id="prices" style="background:var(--bg-light);">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow" data-reveal>Цены</span>
-      <h2 class="d1" data-reveal>Установка ГБО в Сочи <span style="color:var(--blue);">от 85 000 ₽</span></h2>
-      <p class="d2" data-reveal>Получите независимость от цен на бензин уже сегодня. Ставим ГБО с официальным оформлением в ГАИ.</p>
+
+      <h2 class="d1" data-reveal>Стоимость установки ГБО</h2>
+      <p class="d2" data-reveal>Начальная цена зависит от количества цилиндров двигателя.</p>
     </div>
     <div class="price-grid">
       <div class="glass price-card" data-reveal>
@@ -1048,82 +1064,18 @@
   </div>
 </section>
 
-<!-- ===== BUSINESS ===== -->
-<section class="business dark-sec" id="business">
-  <div class="container business-grid">
-    <div data-reveal>
-      <span class="eyebrow">Специальные условия</span>
-      <h2 style="margin-top:12px;">Установка ГБО на <em>коммерческий транспорт</em> и спецтехнику по лучшим ценам</h2>
-      <p style="color:#c6d2e2;font-size:15.5px;margin:14px 0 20px;">Gaz service — надёжный партнёр для бизнеса. Помогаем автопаркам экономить на топливе.</p>
-      <ul>
-        <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12l6 6L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Таксопарки</li>
-        <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12l6 6L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Автопарки Газелей</li>
-        <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12l6 6L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Грузовой автотранспорт</li>
-        <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12l6 6L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Спецтехника</li>
-      </ul>
-    </div>
-    <div class="media-frame d1" data-reveal>
-      <video autoplay muted loop playsinline poster="assets/video/b2b-fleet-poster.jpg"><source src="assets/video/b2b-fleet.mp4" type="video/mp4"></video>
-    </div>
-  </div>
-</section>
-
-<!-- ===== METHANE ===== -->
-<section class="methane" id="methane">
-  <div class="container">
-    <div class="glass methane-box" data-reveal>
-      <span class="eyebrow">Акция</span>
-      <h2 style="margin-top:12px;">Установка ГБО за 1 день <span>экономия до 50% на топливе</span></h2>
-      <div class="methane-list">
-        <div class="methane-item"><div class="check"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 12l6 6L20 6" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><p>Пропан дешевле бензина в 2–3 раза. Установка окупается за 20–30 тысяч км, дальше вы просто экономите на каждой заправке.</p></div>
-        <div class="methane-item"><div class="check"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 12l6 6L20 6" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><p>Экологичнее бензина: пропан сгорает чище, меньше нагара в двигателе — ресурс мотора увеличивается.</p></div>
-        <div class="methane-item"><div class="check"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 12l6 6L20 6" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><p>Безопасно: баллоны проходят сертификацию, запорная арматура перекрывает газ автоматически при обрыве магистрали.</p></div>
-      </div>
-      <a href="tel:+79275021415" class="btn call-now">Позвонить <span>+7 927 502-14-15</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ===== PROMOS / АКЦИИ ===== -->
-<section id="promos">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow" data-reveal>Акции</span>
-      <h2 class="d1" data-reveal>Выгодные предложения</h2>
-      <p class="d2" data-reveal>Действующие акции Gaz service. Уточняйте условия при записи.</p>
-    </div>
-    <div class="services-grid">
-      <div class="glass promo-card" data-reveal><video autoplay muted loop playsinline poster="assets/video/service-gbo-repair-poster.jpg"><source src="assets/video/service-gbo-repair.mp4" type="video/mp4"></video><div class="shade"></div>
-        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4M7.8 4.5a2 2 0 0 1 1.4-.6 2 2 0 0 0 1.4-.6l1-1a2 2 0 0 1 2.8 0l1 1a2 2 0 0 0 1.4.6 2 2 0 0 1 1.9 1.9 2 2 0 0 0 .6 1.4l1 1a2 2 0 0 1 0 2.8l-1 1a2 2 0 0 0-.6 1.4 2 2 0 0 1-1.9 1.9 2 2 0 0 0-1.4.6l-1 1a2 2 0 0 1-2.8 0l-1-1a2 2 0 0 0-1.4-.6 2 2 0 0 1-1.9-1.9 2 2 0 0 0-.6-1.4l-1-1a2 2 0 0 1 0-2.8l1-1A2 2 0 0 0 5.9 6.4 2 2 0 0 1 7.8 4.5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
-        <h3>Скидка на ТО после установки ГБО</h3>
-        <p>Поставили у нас газ — техобслуживание дальше идёт со скидкой.</p><span class="line"></span>
-      </div>
-      <div class="glass promo-card" data-reveal><video autoplay muted loop playsinline poster="assets/video/service-diagnostic-poster.jpg"><source src="assets/video/service-diagnostic.mp4" type="video/mp4"></video><div class="shade"></div>
-        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M7 10l2.5 2.5L15 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h3>Бесплатная диагностика при установке</h3>
-        <p>Перед монтажом ГБО проверяем двигатель бесплатно.</p><span class="line"></span>
-      </div>
-      <div class="glass promo-card" data-reveal><video autoplay muted loop playsinline poster="assets/video/b2b-fleet-poster.jpg"><source src="assets/video/b2b-fleet.mp4" type="video/mp4"></video><div class="shade"></div>
-        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 13l2-5a2 2 0 0 1 2-1.3h10A2 2 0 0 1 19 8l2 5v5h-3M3 18v-5m0 5h3m0 0a2 2 0 1 0 4 0m8 0a2 2 0 1 0-4 0" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
-        <h3>Спеццена для таксопарков и автопарков</h3>
-        <p>Оборудуем автопарк газом по особым условиям. Считаем под ваш объём.</p><span class="line"></span>
-      </div>
-      <div class="glass promo-card" data-reveal><video autoplay muted loop playsinline poster="assets/video/service-climate-poster.jpg"><source src="assets/video/service-climate.mp4" type="video/mp4"></video><div class="shade"></div>
-        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M12 6l3-3M12 6L9 3M4.5 9l3.5 2M4.5 15l3.5-2M19.5 9L16 11M19.5 15L16 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h3>Зимняя заправка кондиционера со скидкой</h3>
-        <p>Сезонное предложение: обслуживаем и заправляем кондиционер зимой дешевле.</p><span class="line"></span>
-      </div>
-    </div>
-  </div>
-</section>
-
+<div class="container gas-facts">
+  <details id="methane"><summary>Срок установки и экономия на топливе</summary>
+    <p>Установка ГБО занимает один день. Экономия на топливе может достигать 50%. Чтобы оценить ее для вашей машины, назовите мастеру средний расход бензина и пробег за месяц.</p>
+  </details>
+  <details><summary>Оборудование и этапы установки ГБО</summary>
 <!-- ===== BRANDS ===== -->
 <section id="brands">
   <div class="container">
     <div class="section-head">
       <span class="eyebrow" data-reveal>Оборудование</span>
-      <h2 class="d1" data-reveal>Работаем только с лучшими</h2>
-      <p class="d2" data-reveal>Ставим проверенные марки ГБО. Ремонтируем оборудование любого производителя.</p>
+      <h2 class="d1" data-reveal>Марки газового оборудования</h2>
+      <p class="d2" data-reveal>Ремонтируем ГБО разных производителей.</p>
     </div>
     <div class="brands-grid">
       <div class="brand-card" data-reveal>OMVL</div>
@@ -1163,28 +1115,82 @@
   </div>
 </section>
 
+  </details>
+  <details><summary>ГБО для таксопарков и коммерческого транспорта</summary>
+<!-- ===== BUSINESS ===== -->
+<section class="business dark-sec" id="business">
+  <div class="container business-grid">
+    <div data-reveal>
+      <span class="eyebrow">Специальные условия</span>
+      <h2 style="margin-top:12px;">Установка ГБО на <em>коммерческий транспорт</em> и спецтехнику</h2>
+      <p style="color:#c6d2e2;font-size:15.5px;margin:14px 0 20px;">Для таксопарков и автопарков действуют специальные цены. Стоимость зависит от количества машин и типа двигателей.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12l6 6L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Таксопарки</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12l6 6L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Автопарки Газелей</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12l6 6L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Грузовой автотранспорт</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12l6 6L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Спецтехника</li>
+      </ul>
+    </div>
+    <div class="media-frame d1" data-reveal>
+      <video autoplay muted loop playsinline poster="assets/video/b2b-fleet-poster.jpg"><source src="assets/video/b2b-fleet.mp4" type="video/mp4"></video>
+    </div>
+  </div>
+</section>
+
+  </details>
+</div>
+<!-- ===== PROMOS / АКЦИИ ===== -->
+<section id="promos">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>Акции</span>
+      <h2 class="d1" data-reveal>Предложения автосервиса</h2>
+      <p class="d2" data-reveal>Назовите промокод САЙТ при записи на ремонт или установку ГБО. Уточните у Александра, какие скидки действуют для вашей машины.</p>
+    </div>
+    <div class="services-grid">
+      <div class="glass promo-card" data-reveal><video autoplay muted loop playsinline poster="assets/video/service-gbo-repair-poster.jpg"><source src="assets/video/service-gbo-repair.mp4" type="video/mp4"></video><div class="shade"></div>
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4M7.8 4.5a2 2 0 0 1 1.4-.6 2 2 0 0 0 1.4-.6l1-1a2 2 0 0 1 2.8 0l1 1a2 2 0 0 0 1.4.6 2 2 0 0 1 1.9 1.9 2 2 0 0 0 .6 1.4l1 1a2 2 0 0 1 0 2.8l-1 1a2 2 0 0 0-.6 1.4 2 2 0 0 1-1.9 1.9 2 2 0 0 0-1.4.6l-1 1a2 2 0 0 1-2.8 0l-1-1a2 2 0 0 0-1.4-.6 2 2 0 0 1-1.9-1.9 2 2 0 0 0-.6-1.4l-1-1a2 2 0 0 1 0-2.8l1-1A2 2 0 0 0 5.9 6.4 2 2 0 0 1 7.8 4.5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <h3>Скидка на ТО после установки ГБО</h3>
+        <p>После установки ГБО у нас можно пройти техобслуживание со скидкой.</p><span class="line"></span>
+      </div>
+      <div class="glass promo-card" data-reveal><video autoplay muted loop playsinline poster="assets/video/service-diagnostic-poster.jpg"><source src="assets/video/service-diagnostic.mp4" type="video/mp4"></video><div class="shade"></div>
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M7 10l2.5 2.5L15 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Бесплатная диагностика при установке</h3>
+        <p>Перед монтажом ГБО проверяем двигатель бесплатно.</p><span class="line"></span>
+      </div>
+      <div class="glass promo-card" data-reveal><video autoplay muted loop playsinline poster="assets/video/b2b-fleet-poster.jpg"><source src="assets/video/b2b-fleet.mp4" type="video/mp4"></video><div class="shade"></div>
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 13l2-5a2 2 0 0 1 2-1.3h10A2 2 0 0 1 19 8l2 5v5h-3M3 18v-5m0 5h3m0 0a2 2 0 1 0 4 0m8 0a2 2 0 1 0-4 0" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <h3>Скидка 5% на ремонт</h3>
+        <p>При записи по телефону назовите Александру промокод САЙТ. Скидка действует на работы.</p><span class="line"></span>
+      </div>
+      <div class="glass promo-card" data-reveal><video autoplay muted loop playsinline poster="assets/video/service-climate-poster.jpg"><source src="assets/video/service-climate.mp4" type="video/mp4"></video><div class="shade"></div>
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M12 6l3-3M12 6L9 3M4.5 9l3.5 2M4.5 15l3.5-2M19.5 9L16 11M19.5 15L16 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Зимняя заправка кондиционера со скидкой</h3>
+        <p>Сезонное предложение: обслуживаем и заправляем кондиционер зимой дешевле.</p><span class="line"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===== ABOUT ===== -->
 <section id="about">
   <div class="container">
     <div class="section-head">
       <span class="eyebrow" data-reveal>О компании</span>
-      <h2 class="d1" data-reveal>Автосервис, которому <span class="accent" style="color:var(--blue);">можно доверять</span></h2>
-      <p class="d2" data-reveal>Высококлассный сервис и честный ремонт для вашего автомобиля в Сочи.</p>
+      <h2 class="d1" data-reveal>Gaz service на Мацесте</h2>
+      <p class="d2" data-reveal>Сочи, ул. Фурманова, 2/2. Работаем по записи с 9:00.</p>
     </div>
     <div class="about-grid">
       <div class="glass about-card" data-reveal>
-        <h3>С чего всё началось</h3>
-        <p>Начинали мы с газового оборудования. Для Сочи тема живая, топливо тут недешёвое, и водители быстро считают, сколько уходит на бензин. С этого и пошли, а дальше стали делать климат и диагностику, потому что клиенты сами просили.</p>
+        <h3>Ремонт и техническое обслуживание</h3>
+        <p>Проводим компьютерную диагностику двигателя и ТО. Ремонтируем ходовую, подвеску и автоэлектрику. Если нужна помощь электрика с выездом, уточните адрес и время по телефону.</p>
       </div>
       <div class="glass about-card d1" data-reveal>
-        <h3>Обслуживаем машины любых марок</h3>
-        <p>От бюджетных седанов до премиальных внедорожников — берёмся за любую марку и модель. Так было с самого начала, так работаем и сейчас.</p>
+        <h3>Газовое оборудование</h3>
+        <p>Мы начинали с установки ГБО. За это время установили не менее 500 комплектов. Работаем с легковыми автомобилями и коммерческим транспортом.</p>
       </div>
     </div>
-    <div class="mission d1" data-reveal>
-      <h3>Наша миссия</h3>
-      <p>Хотим, чтобы машина не отнимала у вас нервы и деньги. Вовремя проверить, вовремя починить, чтобы вы занимались своими делами, а не стояли в очереди на сервис.</p>
-    </div>
+
   </div>
 </section>
 
@@ -1309,7 +1315,7 @@
   document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeUseful();}});
   document.querySelectorAll('.nav-overlay a').forEach(a=>a.addEventListener('click',()=>{burgerBtn.classList.remove('is-open');navOverlay.classList.remove('is-open');}));
   const st=document.getElementById('servicesToggle'),ss=document.getElementById('servicesSub');
-  st.addEventListener('click',()=>{st.classList.toggle('open');ss.classList.toggle('is-open');});
+  st.addEventListener('click',()=>{st.classList.toggle('open');st.setAttribute('aria-expanded',ss.classList.toggle('is-open'));});
 
   // scroll reveal
   const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.14});
@@ -1320,12 +1326,6 @@
     c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');});
   });
 
-  // count-up
-  const cUp=(el)=>{const t=parseFloat(el.getAttribute('data-count'));let n=0;const step=Math.max(1,Math.ceil(t/28));const suffix=el.querySelector('.suffix')?.outerHTML||'';
-    if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.innerHTML=t+suffix;return;}
-    const tick=()=>{n+=step;if(n>=t){n=t;}el.innerHTML=n+suffix;if(n<t)requestAnimationFrame(tick);};tick();};
-  const io2=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){cUp(e.target);io2.unobserve(e.target);}});},{threshold:.6});
-  document.querySelectorAll('[data-count]').forEach(el=>io2.observe(el));
 </script>
 
 
