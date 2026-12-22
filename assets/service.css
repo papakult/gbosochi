@@ -1,0 +1,72 @@
+html {scroll-padding-top:90px}
+.nav-overlay {overflow-y:auto; padding-bottom:84px}
+.nav-overlay:not(.is-open) {visibility:hidden}
+.hero .hero-inner {width:100%; padding:clamp(34px,5vw,68px) 24px 48px}
+.hero h1 {max-width:720px; text-wrap:balance}
+.hero .hero-stats {display:grid;grid-template-columns:repeat(4,1fr)}
+.hero .stat {min-width:0}
+.hero-ctas .call-now {order:-1}
+.btn.call-now,.sticky-bar a.call {
+  background:linear-gradient(110deg,#175bcd,#1265db);
+  color:white; gap:8px; flex-wrap:wrap; text-align:center; padding:16px 24px
+}
+.call-now span,.call span,.repair span {white-space:nowrap}
+.sticky-bar {padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+.sticky-bar-spacer {height:calc(76px + env(safe-area-inset-bottom))}
+.sticky-bar a.call {max-width:520px;margin:auto}
+.sticky-bar {justify-content:center}
+.repair {
+  background:#101e30; color:white; border-radius:20px; overflow:hidden;
+  display:grid; grid-template-columns:1.25fr 1fr; margin-bottom:16px
+}
+.repair div {padding:clamp(24px,4vw,48px)}
+.repair h3 {font:700 clamp(25px,3vw,36px)/1.15 Rubik,sans-serif}
+.repair p,.map-embed p {font-size:17px; line-height:1.55; margin:16px 0 22px; color:#d7e2ef}
+.repair a {font:600 17px/1.6 Rubik,sans-serif; color:#91e1ff;text-underline-offset:4px;text-decoration:underline}
+.repair img {width:100%;height:100%;object-fit:cover;mask-image:linear-gradient(90deg,transparent,black 32%)}
+.contacts-grid .map-embed {
+  min-height:260px; display:grid; place-items:center; text-align:center; padding:25px 16px;
+  background:linear-gradient(#07162acf,#07162adc),url(/assets/video/car-1-sedan-poster.jpg) center/cover
+}
+.map-embed h3 {font:700 24px Rubik,sans-serif;color:white}
+.contacts-panel,.map-embed,.contacts-grid>* {min-width:0}
+.form-wrap p.lead,footer {color:#b9c8dc}
+@media(max-width:760px){
+  .hero .hero-stats {grid-template-columns:1fr 1fr;gap:10px}
+  .hero .stat {padding:16px}
+  .hero-ctas {margin-bottom:28px;gap:10px}
+  .hero .hero-inner {padding-bottom:0}
+  .repair {grid-template-columns:1fr}
+  .repair img {height:180px;mask-image:linear-gradient(180deg,transparent,black 26%)}
+  .repair div {padding-bottom:8px}
+  .contacts-panel {padding:24px 18px}
+  .call-now.btn,.sticky-bar a.call {padding:15px 10px;font-size:15px}
+  .btn.call-now {width:100%}
+  .hero-ctas .btn {width:100%}
+  .promo-inner .txt {font-size:13px;text-align:center}
+  .hero .eyebrow {font-size:11px}
+  .hero .stat .num {font-size:25px}
+  .jdm-grid {grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:375px){
+  .btn.call-now,.sticky-bar a.call {font-size:14px;gap:6px}
+  .container,.hero .hero-inner {padding-inline:15px}
+  .hero .stat {padding:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  html {scroll-behavior:auto}
+  *::before,*::after,.hero-grid {animation:none!important}
+}
+header {background:rgba(8,13,20,.95)}
+.hero {padding:32px 0 58px}
+.hero-ctas .btn-blue::before {animation:none}
+@media(min-width:900px) {
+  .sticky-bar,.sticky-bar-spacer {display:none}
+  body:has(.sticky-bar) .cookie-panel {bottom:18px;left:auto;right:18px}
+}
+@media(max-width:760px) {
+  .hero {padding:0}
+  .hero .hero-inner {padding-top:36px}
+  .hero h1 {margin:14px 0}
+  .hero p.lead {margin-bottom:20px}
+}

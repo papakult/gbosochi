@@ -107,8 +107,8 @@ header{background:rgba(8,13,20,.72);border-bottom:1px solid rgba(255,255,255,.06
 .brand-card:hover{box-shadow:0 12px 26px -12px rgba(21,60,140,.3)}
 .dark-sec .step{border-color:rgba(255,255,255,.08)}
 .step-num{box-shadow:0 6px 16px -5px rgba(47,125,246,.6)}
-.mission{border:1px solid rgba(127,220,255,.14);background:linear-gradient(135deg, rgba(8,13,20,.78), rgba(15,30,60,.9)),url('https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=1400&auto=format&fit=crop') center/cover}
-.form-section .fs-bg{background:linear-gradient(160deg, rgba(8,13,20,.82), rgba(10,20,40,.95)),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1600&auto=format&fit=crop') center/cover}
+.mission{border:1px solid rgba(127,220,255,.14);background:linear-gradient(135deg, rgba(8,13,20,.78), rgba(15,30,60,.9)),url('/assets/video/car-4-luxury-poster.jpg') center/cover}
+.form-section .fs-bg{background:linear-gradient(160deg, rgba(8,13,20,.82), rgba(10,20,40,.95)),url('/assets/video/car-4-luxury-poster.jpg') center/cover}
 .field input{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.055)}
 .field input:focus{box-shadow:0 0 0 3px rgba(56,198,244,.18);background:rgba(255,255,255,.08)}
 .cc{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.055)}
