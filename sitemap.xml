@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gbosochi.ru/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -137,5 +138,29 @@
     <loc>https://gbosochi.ru/geo/psebay</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gbosochi.ru/remont-avtomobiley/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gbosochi.ru/remont-dvigatelya/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gbosochi.ru/remont-hodovoy/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gbosochi.ru/avtoelektrik/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gbosochi.ru/diagnostika-avtomobilya/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gbosochi.ru/remont-avtokonditsionerov/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

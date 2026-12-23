@@ -110,3 +110,9 @@ details[open]>summary::after {content:"−"}
   .logo-text span {font-size:8px;letter-spacing:.12em}
   .hero h1 {font-size:clamp(23px,7.35vw,26px)}
 }
+
+.auto-repair .workshop-head {justify-content:flex-start;column-gap:24px}
+.auto-repair .workshop-head h2 {margin-right:auto}
+.repair-links {display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:14px}
+.repair-links a {color:#144fa9;font-weight:700;font-size:16px;line-height:1.5;padding:5px 0;text-decoration:underline;text-underline-offset:4px}
+.repair-links a:hover {color:#0b387e}
