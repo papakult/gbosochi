@@ -2,6 +2,16 @@
 .hero .hero-inner {padding-block:52px}
 .hero h1 {text-wrap:initial;font-size:clamp(32px,4.2vw,54px)}
 .hero .lead {text-wrap:pretty}
+.gas-rates {
+  display:grid;grid-template-columns:repeat(3,1fr);max-width:536px;
+  margin:0 0 24px;color:#f6faff;font-family:Rubik,sans-serif
+}
+.gas-rates div+div {border-left:1px solid #769ec570;padding-left:clamp(9px,3vw,28px)}
+.gas-rates dt {font-size:clamp(12px,3vw,15px);color:#c2cdda}
+.gas-rates dd {
+  margin-top:4px;font-size:clamp(17px,4.7vw,28px);
+  font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums
+}
 .directions,.workshop-phone {display:flex;align-items:center;gap:16px}
 .directions {max-width:536px;margin:0 0 25px}
 .directions a {
@@ -57,7 +67,7 @@ details[open]>summary::after {content:"−"}
 #symptoms .fault-hints p {color:#dfe9f4;margin:0 0 19px 22px}
 .estimate {background:white;display:flex;align-items:center;justify-content:space-between;gap:26px;padding:26px 32px;border-radius:20px}
 .estimate .call-now {flex:none}
-#gas {padding:0 0 44px}
+#services {padding-bottom:44px}
 #prices {padding:0 0 28px}
 #prices .section-head {margin-bottom:22px}
 #prices .section-head h2 {font-size:clamp(24px,2.6vw,30px)}
@@ -79,7 +89,7 @@ details[open]>summary::after {content:"−"}
   .directions {gap:14px;margin-bottom:20px}
   .directions a {padding:14px 0}
   .workshop-phone>span {display:none}
-  #services {padding:42px 0}
+  #services,.auto-repair {padding:42px 0}
   .job-grid,.fault-picker {grid-template-columns:minmax(0,1fr)}
   .job video {max-height:190px}
   .vehicle img {mask-image:linear-gradient(to bottom,#000 78%,transparent)}
